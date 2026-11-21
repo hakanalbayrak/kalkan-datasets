@@ -1,8 +1,8 @@
 {
   "protection_layer": "exact_blocking",
-  "generated_at": "2026-11-13T04:25:56.241Z",
-  "version": "v1-de23400504429b65",
-  "entry_count": 248,
+  "generated_at": "2026-11-21T10:17:02.656Z",
+  "version": "v1-1fecdf8ae2eeee6a",
+  "entry_count": 256,
   "entries": [
     {
       "phone_number": "+902123156500",
@@ -299,6 +299,12 @@
       "block": true
     },
     {
+      "phone_number": "+902129222547",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+902129222596",
       "label": "Reported",
       "category": null,
@@ -306,6 +312,12 @@
     },
     {
       "phone_number": "+902129222598",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902129222657",
       "label": "Reported",
       "category": null,
       "block": true
@@ -384,12 +396,18 @@
     },
     {
       "phone_number": "+902129453932",
-      "label": "Spam",
+      "label": "Reported",
       "category": null,
       "block": true
     },
     {
       "phone_number": "+902129454244",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902129454996",
       "label": "Reported",
       "category": null,
       "block": true
@@ -583,6 +601,12 @@
     {
       "phone_number": "+902169220184",
       "label": "Su arıtma",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902169220849",
+      "label": "Reported",
       "category": null,
       "block": true
     },
@@ -853,6 +877,12 @@
     {
       "phone_number": "+905422011201",
       "label": "Fraud",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+905428583471",
+      "label": "Reported",
       "category": null,
       "block": true
     },
@@ -1223,6 +1253,12 @@
       "block": true
     },
     {
+      "phone_number": "+908505120901",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+908505321607",
       "label": "Reported",
       "category": null,
@@ -1445,6 +1481,12 @@
       "block": true
     },
     {
+      "phone_number": "+908509010407",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+908509010557",
       "label": "Spam",
       "category": null,
@@ -1465,6 +1507,12 @@
     {
       "phone_number": "+908509010849",
       "label": "Reported by user",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+908509010856",
+      "label": "Reported",
       "category": null,
       "block": true
     },
@@ -1494,9 +1542,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 4073,
+    "total_numbers_considered": 4081,
     "identify_count": 3825,
-    "exact_blocking_count": 248,
+    "exact_blocking_count": 256,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },

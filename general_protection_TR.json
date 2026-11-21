@@ -1,8 +1,8 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-11-13T04:25:56.241Z",
-  "version": "v1-ea07d185f0b10656",
-  "entry_count": 4073,
+  "generated_at": "2026-11-21T10:17:02.656Z",
+  "version": "v1-710ab0c1a42a4165",
+  "entry_count": 4081,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -2621,6 +2621,12 @@
       "block_recommended": true
     },
     {
+      "phone_number": "+902129222547",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+902129222596",
       "label": "Reported",
       "block": true,
@@ -2628,6 +2634,12 @@
     },
     {
       "phone_number": "+902129222598",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129222657",
       "label": "Reported",
       "block": true,
       "block_recommended": true
@@ -2718,12 +2730,18 @@
     },
     {
       "phone_number": "+902129453932",
-      "label": "Spam",
+      "label": "Reported",
       "block": true,
       "block_recommended": true
     },
     {
       "phone_number": "+902129454244",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129454996",
       "label": "Reported",
       "block": true,
       "block_recommended": true
@@ -4051,6 +4069,12 @@
     {
       "phone_number": "+902169220184",
       "label": "Su arıtma",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902169220849",
+      "label": "Reported",
       "block": true,
       "block_recommended": true
     },
@@ -22349,6 +22373,12 @@
       "block_recommended": false
     },
     {
+      "phone_number": "+905428583471",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+905432114913",
       "label": "PTT - PİYADELER ACENTELİĞİ",
       "block": false,
@@ -23951,6 +23981,12 @@
       "block_recommended": true
     },
     {
+      "phone_number": "+908505120901",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+908505321144",
       "label": "Dyson Destek Hattı",
       "block": false,
@@ -24389,6 +24425,12 @@
       "block_recommended": true
     },
     {
+      "phone_number": "+908509010407",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+908509010557",
       "label": "Spam",
       "block": true,
@@ -24409,6 +24451,12 @@
     {
       "phone_number": "+908509010849",
       "label": "Reported by user",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+908509010856",
+      "label": "Reported",
       "block": true,
       "block_recommended": true
     },
