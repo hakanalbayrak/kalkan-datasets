@@ -1,8 +1,8 @@
 {
   "protection_layer": "caller_id_exact",
-  "generated_at": "2026-11-21T10:17:02.656Z",
-  "version": "v1-94a5b01e321e3403",
-  "entry_count": 3825,
+  "generated_at": "2026-11-21T19:58:15.081Z",
+  "version": "v1-4bb9daa062f31b86",
+  "entry_count": 3824,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -19090,11 +19090,6 @@
       "category": null
     },
     {
-      "phone_number": "+908507710146",
-      "label": "Spam",
-      "category": null
-    },
-    {
       "phone_number": "+908508002967",
       "label": "Boyner Müşteri Hizmetleri",
       "category": null
@@ -19131,9 +19126,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 4081,
-    "identify_count": 3825,
-    "exact_blocking_count": 256,
+    "total_numbers_considered": 4083,
+    "identify_count": 3824,
+    "exact_blocking_count": 259,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },

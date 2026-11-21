@@ -1,8 +1,8 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-11-21T10:17:02.656Z",
-  "version": "v1-710ab0c1a42a4165",
-  "entry_count": 4081,
+  "generated_at": "2026-11-21T19:58:15.081Z",
+  "version": "v1-5aac5f73d2acaedd",
+  "entry_count": 4083,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -2605,6 +2605,12 @@
     {
       "phone_number": "+902129221793",
       "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129221805",
+      "label": "Reported by user",
       "block": true,
       "block_recommended": true
     },
@@ -22643,6 +22649,12 @@
       "block_recommended": false
     },
     {
+      "phone_number": "+905524213818",
+      "label": "Reported by user",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+905531499201",
       "label": "Fraud",
       "block": true,
@@ -24312,9 +24324,9 @@
     },
     {
       "phone_number": "+908507710146",
-      "label": "Spam",
-      "block": false,
-      "block_recommended": false
+      "label": "Reported by user",
+      "block": true,
+      "block_recommended": true
     },
     {
       "phone_number": "+908507710195",
