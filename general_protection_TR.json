@@ -1,7 +1,7 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-11-22T14:11:46.475Z",
-  "version": "v1-6d3c56d4f5e1d935",
+  "generated_at": "2026-11-26T07:44:25.355Z",
+  "version": "v1-6a230d7cc70877a2",
   "entry_count": 4083,
   "entries": [
     {
@@ -2976,9 +2976,9 @@
     },
     {
       "phone_number": "+902162852000",
-      "label": "Spam",
-      "block": true,
-      "block_recommended": true
+      "label": "Kolay Gelsin Kargo",
+      "block": false,
+      "block_recommended": false
     },
     {
       "phone_number": "+902162911145",

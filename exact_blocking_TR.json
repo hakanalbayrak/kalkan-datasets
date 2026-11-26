@@ -1,8 +1,8 @@
 {
   "protection_layer": "exact_blocking",
-  "generated_at": "2026-11-22T14:11:46.475Z",
-  "version": "v1-12375b813810c7cb",
-  "entry_count": 259,
+  "generated_at": "2026-11-26T07:44:25.355Z",
+  "version": "v1-00ea21f95706af48",
+  "entry_count": 258,
   "entries": [
     {
       "phone_number": "+902123156500",
@@ -564,12 +564,6 @@
     },
     {
       "phone_number": "+902162700320",
-      "label": "Spam",
-      "category": null,
-      "block": true
-    },
-    {
-      "phone_number": "+902162852000",
       "label": "Spam",
       "category": null,
       "block": true
@@ -1561,8 +1555,8 @@
   ],
   "routing_summary": {
     "total_numbers_considered": 4083,
-    "identify_count": 3824,
-    "exact_blocking_count": 259,
+    "identify_count": 3825,
+    "exact_blocking_count": 258,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },

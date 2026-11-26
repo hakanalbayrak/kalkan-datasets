@@ -1,8 +1,8 @@
 {
   "protection_layer": "caller_id_exact",
-  "generated_at": "2026-11-22T14:11:46.475Z",
-  "version": "v1-a0b1a8db38223f5e",
-  "entry_count": 3824,
+  "generated_at": "2026-11-26T07:44:25.355Z",
+  "version": "v1-cc12918a8f29aeab",
+  "entry_count": 3825,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -2007,6 +2007,11 @@
     {
       "phone_number": "+902162808888",
       "label": "Aksigorta İstanbul Anadolu Bölge Hattı 2",
+      "category": null
+    },
+    {
+      "phone_number": "+902162852000",
+      "label": "Kolay Gelsin Kargo",
       "category": null
     },
     {
@@ -19127,8 +19132,8 @@
   ],
   "routing_summary": {
     "total_numbers_considered": 4083,
-    "identify_count": 3824,
-    "exact_blocking_count": 259,
+    "identify_count": 3825,
+    "exact_blocking_count": 258,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },
