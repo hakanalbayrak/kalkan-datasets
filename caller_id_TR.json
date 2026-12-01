@@ -1,8 +1,8 @@
 {
   "protection_layer": "caller_id_exact",
-  "generated_at": "2026-11-26T07:44:25.355Z",
-  "version": "v1-cc12918a8f29aeab",
-  "entry_count": 3825,
+  "generated_at": "2026-12-01T08:52:27.803Z",
+  "version": "v1-95e6a1d55c7177a5",
+  "entry_count": 3987,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -717,6 +717,11 @@
     {
       "phone_number": "+902123240405",
       "label": "PTT - BEŞİKTAŞ POSTA DAĞITIM MÜDÜRLÜĞÜ",
+      "category": null
+    },
+    {
+      "phone_number": "+902123275629",
+      "label": "Akbank Beşiktaş Şubesi",
       "category": null
     },
     {
@@ -1685,6 +1690,16 @@
       "category": null
     },
     {
+      "phone_number": "+902127025005",
+      "label": "Dönersan",
+      "category": null
+    },
+    {
+      "phone_number": "+902127027777",
+      "label": "7 Days Sigorta Florya",
+      "category": null
+    },
+    {
       "phone_number": "+902127052600",
       "label": "Gratis Genel Müdürlük",
       "category": null
@@ -1702,6 +1717,61 @@
     {
       "phone_number": "+902127058900",
       "label": "PASHA Bank Genel İletişim",
+      "category": null
+    },
+    {
+      "phone_number": "+902127061076",
+      "label": "Spektrotek",
+      "category": null
+    },
+    {
+      "phone_number": "+902127061241",
+      "label": "Maya Vize",
+      "category": null
+    },
+    {
+      "phone_number": "+902127062006",
+      "label": "Küresel Patent",
+      "category": null
+    },
+    {
+      "phone_number": "+902127063010",
+      "label": "BVF Bilgi Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902127063476",
+      "label": "Fabrika Tech",
+      "category": null
+    },
+    {
+      "phone_number": "+902127064066",
+      "label": "HızlıKartuş",
+      "category": null
+    },
+    {
+      "phone_number": "+902127064686",
+      "label": "Primera Yapı",
+      "category": null
+    },
+    {
+      "phone_number": "+902127066312",
+      "label": "DUNS Help Türkiye",
+      "category": null
+    },
+    {
+      "phone_number": "+902127066660",
+      "label": "Küresel Patent",
+      "category": null
+    },
+    {
+      "phone_number": "+902127067258",
+      "label": "Anatrica",
+      "category": null
+    },
+    {
+      "phone_number": "+902127067919",
+      "label": "Çetinsaya Hukuk Bürosu",
       "category": null
     },
     {
@@ -1825,6 +1895,26 @@
       "category": null
     },
     {
+      "phone_number": "+902128240114",
+      "label": "Fizyoform",
+      "category": null
+    },
+    {
+      "phone_number": "+902128240255",
+      "label": "AGT Kurye",
+      "category": null
+    },
+    {
+      "phone_number": "+902128242517",
+      "label": "Piva Teknik",
+      "category": null
+    },
+    {
+      "phone_number": "+902128242818",
+      "label": "Tema Akademi",
+      "category": null
+    },
+    {
       "phone_number": "+902128303147",
       "label": "PTT - KIRAÇ KARGO DAĞITIM MÜDÜRLÜĞÜ",
       "category": null
@@ -1935,8 +2025,238 @@
       "category": null
     },
     {
+      "phone_number": "+902129080306",
+      "label": "Canon Ofis",
+      "category": null
+    },
+    {
+      "phone_number": "+902129080660",
+      "label": "İfaş Türk Mali Müşavirlik",
+      "category": null
+    },
+    {
+      "phone_number": "+902129080661",
+      "label": "İfaş Türk Mali Müşavirlik",
+      "category": null
+    },
+    {
+      "phone_number": "+902129080908",
+      "label": "Vega Hazır Beton",
+      "category": null
+    },
+    {
+      "phone_number": "+902129081717",
+      "label": "Vera Diş",
+      "category": null
+    },
+    {
+      "phone_number": "+902129086209",
+      "label": "Bilir Yapı",
+      "category": null
+    },
+    {
+      "phone_number": "+902129161240",
+      "label": "Volan Uluslararası Hava Kargo",
+      "category": null
+    },
+    {
+      "phone_number": "+902129161520",
+      "label": "rggA Mimarlık",
+      "category": null
+    },
+    {
+      "phone_number": "+902129161993",
+      "label": "WE World Express Istanbul",
+      "category": null
+    },
+    {
+      "phone_number": "+902129162728",
+      "label": "Bilsa Bilişim",
+      "category": null
+    },
+    {
+      "phone_number": "+902129162925",
+      "label": "Alp Halı",
+      "category": null
+    },
+    {
+      "phone_number": "+902129163940",
+      "label": "Auronix Systems",
+      "category": null
+    },
+    {
       "phone_number": "+902129191500",
       "label": "DHL Kargo",
+      "category": null
+    },
+    {
+      "phone_number": "+902129221537",
+      "label": "Tesla Servis",
+      "category": null
+    },
+    {
+      "phone_number": "+902129222450",
+      "label": "Tesla Türkiye Yol Yardım",
+      "category": null
+    },
+    {
+      "phone_number": "+902129311193",
+      "label": "Mega Print Pack",
+      "category": null
+    },
+    {
+      "phone_number": "+902129312888",
+      "label": "The Peninsula Istanbul",
+      "category": null
+    },
+    {
+      "phone_number": "+902129315585",
+      "label": "Terrace Tema Site Yönetimi",
+      "category": null
+    },
+    {
+      "phone_number": "+902129316006",
+      "label": "RISE Yapı ve Deprem Mühendisliği",
+      "category": null
+    },
+    {
+      "phone_number": "+902129317004",
+      "label": "Baysa",
+      "category": null
+    },
+    {
+      "phone_number": "+902129317270",
+      "label": "ASK Hukuk",
+      "category": null
+    },
+    {
+      "phone_number": "+902129317737",
+      "label": "2T Makine",
+      "category": null
+    },
+    {
+      "phone_number": "+902129340034",
+      "label": "Palmiye Sultan Bungalov / Softwate Bilişim",
+      "category": null
+    },
+    {
+      "phone_number": "+902129340909",
+      "label": "Ulaşlar A.Ş. / Aronya Tarım",
+      "category": null
+    },
+    {
+      "phone_number": "+902129341081",
+      "label": "Lenta Marine",
+      "category": null
+    },
+    {
+      "phone_number": "+902129341276",
+      "label": "Asya Nuts",
+      "category": null
+    },
+    {
+      "phone_number": "+902129341530",
+      "label": "Harmony Fizik Tedavi",
+      "category": null
+    },
+    {
+      "phone_number": "+902129341642",
+      "label": "Üner Hukuk ve Danışmanlık",
+      "category": null
+    },
+    {
+      "phone_number": "+902129341832",
+      "label": "Siriuse",
+      "category": null
+    },
+    {
+      "phone_number": "+902129343629",
+      "label": "Redigo Digital",
+      "category": null
+    },
+    {
+      "phone_number": "+902129343885",
+      "label": "Mutfak Dolabı showroom",
+      "category": null
+    },
+    {
+      "phone_number": "+902129350047",
+      "label": "Türkiye Down Sendromu Derneği",
+      "category": null
+    },
+    {
+      "phone_number": "+902129350102",
+      "label": "Diox Tea Detox",
+      "category": null
+    },
+    {
+      "phone_number": "+902129353080",
+      "label": "Balat Oyuncak Müzesi",
+      "category": null
+    },
+    {
+      "phone_number": "+902129390079",
+      "label": "Stayso Hotel Bomonti",
+      "category": null
+    },
+    {
+      "phone_number": "+902129390162",
+      "label": "Rana Beri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129390898",
+      "label": "Masse Yapı",
+      "category": null
+    },
+    {
+      "phone_number": "+902129392285",
+      "label": "Wefood",
+      "category": null
+    },
+    {
+      "phone_number": "+902129392416",
+      "label": "Firma Hattı",
+      "category": null
+    },
+    {
+      "phone_number": "+902129392800",
+      "label": "Darüşşafaka Cemiyeti",
+      "category": null
+    },
+    {
+      "phone_number": "+902129393151",
+      "label": "TED Okulları",
+      "category": null
+    },
+    {
+      "phone_number": "+902129394051",
+      "label": "Profen İletişim Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129394052",
+      "label": "Profen İletişim Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129394053",
+      "label": "Profen İletişim Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129394054",
+      "label": "Profen İletişim Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129395757",
+      "label": "TED Okulları",
+      "category": null
+    },
+    {
+      "phone_number": "+902129396659",
+      "label": "Uğur Okulları İstanbul Basın Ekspres Kampüsü",
       "category": null
     },
     {
@@ -1945,13 +2265,183 @@
       "category": null
     },
     {
+      "phone_number": "+902129399550",
+      "label": "Tellus Kimya",
+      "category": null
+    },
+    {
       "phone_number": "+902129420404",
       "label": "Allianz Trade Satış Ekibi",
       "category": null
     },
     {
+      "phone_number": "+902129444240",
+      "label": "USLADA Bijoux House",
+      "category": null
+    },
+    {
+      "phone_number": "+902129444455",
+      "label": "Erkanlı",
+      "category": null
+    },
+    {
+      "phone_number": "+902129444944",
+      "label": "PTS Worldwide Express",
+      "category": null
+    },
+    {
+      "phone_number": "+902129445727",
+      "label": "Aveon Global Sigorta",
+      "category": null
+    },
+    {
+      "phone_number": "+902129445858",
+      "label": "Prolegal",
+      "category": null
+    },
+    {
+      "phone_number": "+902129445900",
+      "label": "Nail Art by Yadigar Beauty",
+      "category": null
+    },
+    {
+      "phone_number": "+902129450444",
+      "label": "NAC Telekomünikasyon",
+      "category": null
+    },
+    {
+      "phone_number": "+902129450987",
+      "label": "Tarlan Avukatlık Bürosu",
+      "category": null
+    },
+    {
+      "phone_number": "+902129453000",
+      "label": "Gaziosmanpaşa Eğitim ve Araştırma Hastanesi",
+      "category": null
+    },
+    {
+      "phone_number": "+902129457465",
+      "label": "Ayso Yangın Ürünleri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129458289",
+      "label": "JV Bilgi Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129458643",
+      "label": "ShAds dijital reklam",
+      "category": null
+    },
+    {
+      "phone_number": "+902129459355",
+      "label": "Vitalab",
+      "category": null
+    },
+    {
+      "phone_number": "+902129481903",
+      "label": "Beşiktaş JK",
+      "category": null
+    },
+    {
+      "phone_number": "+902129487800",
+      "label": "Astra Portföy",
+      "category": null
+    },
+    {
+      "phone_number": "+902129487878",
+      "label": "Astra Holding",
+      "category": null
+    },
+    {
+      "phone_number": "+902129750585",
+      "label": "Docco Ofis Çözümleri A.Ş.",
+      "category": null
+    },
+    {
+      "phone_number": "+902129751317",
+      "label": "Recrea Gıda A.Ş.",
+      "category": null
+    },
+    {
+      "phone_number": "+902129751919",
+      "label": "AYCREA",
+      "category": null
+    },
+    {
+      "phone_number": "+902129752618",
+      "label": "GİGDER",
+      "category": null
+    },
+    {
+      "phone_number": "+902129752625",
+      "label": "Belma Öztürk Gürsoy",
+      "category": null
+    },
+    {
+      "phone_number": "+902129752643",
+      "label": "Uzun & Keskin Avukatlık",
+      "category": null
+    },
+    {
+      "phone_number": "+902129752649",
+      "label": "Dijitalin Ofisi",
+      "category": null
+    },
+    {
+      "phone_number": "+902129860111",
+      "label": "CYCLE Marketing",
+      "category": null
+    },
+    {
+      "phone_number": "+902129860260",
+      "label": "Retromoda",
+      "category": null
+    },
+    {
+      "phone_number": "+902129900575",
+      "label": "IPEX Analytics",
+      "category": null
+    },
+    {
+      "phone_number": "+902129900992",
+      "label": "Ustamgeliyor",
+      "category": null
+    },
+    {
+      "phone_number": "+902162030306",
+      "label": "Ünlü & Ergi Hukuk ve Danışmanlık",
+      "category": null
+    },
+    {
       "phone_number": "+902162100223",
       "label": "Türkiye Katılım Sigorta Genel Müdürlük",
+      "category": null
+    },
+    {
+      "phone_number": "+902162120016",
+      "label": "Open English Türkiye",
+      "category": null
+    },
+    {
+      "phone_number": "+902162120173",
+      "label": "Open English Türkiye",
+      "category": null
+    },
+    {
+      "phone_number": "+902162120818",
+      "label": "Ceviz Ağacı",
+      "category": null
+    },
+    {
+      "phone_number": "+902162125233",
+      "label": "Dijipol / Özserneo Sigorta ve Reasürans Brokerliği A.Ş.",
+      "category": null
+    },
+    {
+      "phone_number": "+902162125991",
+      "label": "Bilgehan Berk Hukuk ve Danışmanlık",
       "category": null
     },
     {
@@ -1992,6 +2482,11 @@
     {
       "phone_number": "+902162323088",
       "label": "Scotty Destek Hattı",
+      "category": null
+    },
+    {
+      "phone_number": "+902162370000",
+      "label": "Derslig",
       "category": null
     },
     {
@@ -2912,6 +3407,26 @@
     {
       "phone_number": "+902169397284",
       "label": "QNB Sigorta İstanbul Anadolu Bölge Hattı 3",
+      "category": null
+    },
+    {
+      "phone_number": "+902169890000",
+      "label": "Network Sigorta Aracılık Hiz. Ltd. Şti.",
+      "category": null
+    },
+    {
+      "phone_number": "+902169891101",
+      "label": "Birevim Ümraniye Şubesi",
+      "category": null
+    },
+    {
+      "phone_number": "+902169891945",
+      "label": "Koliva Bilgisayar",
+      "category": null
+    },
+    {
+      "phone_number": "+902169900220",
+      "label": "İnvitrocare Evde Sağlık",
       "category": null
     },
     {
@@ -3930,6 +4445,66 @@
       "category": null
     },
     {
+      "phone_number": "+902323350000",
+      "label": "Biblos Resort Alaçatı",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350015",
+      "label": "Biblos Resort Alacati",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350016",
+      "label": "Biblos Resort Alacati - purchasing",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350019",
+      "label": "Biblos Resort Alacati - accounting",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350373",
+      "label": "Yunanistan Vize Başvuru Merkezi İzmir",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350382",
+      "label": "Euroasia GVS - New Zealand visa services İzmir",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350426",
+      "label": "Yunanistan Vize Başvuru Merkezi İzmir",
+      "category": null
+    },
+    {
+      "phone_number": "+902323350555",
+      "label": "PayTR Çağrı Merkezi",
+      "category": null
+    },
+    {
+      "phone_number": "+902323351040",
+      "label": "Oliviera Private Island Hotel",
+      "category": null
+    },
+    {
+      "phone_number": "+902323351554",
+      "label": "Vayotek Servis Urla",
+      "category": null
+    },
+    {
+      "phone_number": "+902323352080",
+      "label": "Minar Mobilya İzmir Karabaglar Mağazası",
+      "category": null
+    },
+    {
+      "phone_number": "+902323355081",
+      "label": "Denmark / Austria honorary consulates İzmir",
+      "category": null
+    },
+    {
       "phone_number": "+902323373254",
       "label": "PTT - MAVİŞEHİR ŞUBESİ",
       "category": null
@@ -4542,6 +5117,11 @@
     {
       "phone_number": "+902328926480",
       "label": "PTT - SELÇUK MÜDÜRLÜĞÜ",
+      "category": null
+    },
+    {
+      "phone_number": "+902329001828",
+      "label": "Folkart Incity housing project",
       "category": null
     },
     {
@@ -9965,6 +10545,11 @@
       "category": null
     },
     {
+      "phone_number": "+903125840429",
+      "label": "Başkent Doğalgaz",
+      "category": null
+    },
+    {
       "phone_number": "+903125851000",
       "label": "Sağlık Bakanlığı",
       "category": null
@@ -10260,6 +10845,11 @@
       "category": null
     },
     {
+      "phone_number": "+903128900444",
+      "label": "Uzaynet",
+      "category": null
+    },
+    {
       "phone_number": "+903128935001",
       "label": "Evren Belediyesi",
       "category": null
@@ -10270,8 +10860,18 @@
       "category": null
     },
     {
+      "phone_number": "+903129002903",
+      "label": "HBO Max Türkiye Müşteri Hattı",
+      "category": null
+    },
+    {
       "phone_number": "+903129060670",
       "label": "Beytepe Şehit Murat Erdi Eker Devlet Hastanesi",
+      "category": null
+    },
+    {
+      "phone_number": "+903129631788",
+      "label": "PTT Kargo",
       "category": null
     },
     {
@@ -17385,6 +17985,21 @@
       "category": null
     },
     {
+      "phone_number": "+905325242417",
+      "label": "İDA Bilişim Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+905325242480",
+      "label": "Esmer Koltuk",
+      "category": null
+    },
+    {
+      "phone_number": "+905325320000",
+      "label": "Turkcell Müşteri Hizmetleri",
+      "category": null
+    },
+    {
       "phone_number": "+905325903507",
       "label": "PTT - KÜLTÜR KURUMSAL ACENTELİĞİ",
       "category": null
@@ -17765,6 +18380,11 @@
       "category": null
     },
     {
+      "phone_number": "+905391183143",
+      "label": "Bilge Turkseven Eczanesi",
+      "category": null
+    },
+    {
       "phone_number": "+905392248868",
       "label": "PTT - TAYVAN KÜLTÜR MERKEZİ ŞUBESİ",
       "category": null
@@ -18055,6 +18675,11 @@
       "category": null
     },
     {
+      "phone_number": "+905465279497",
+      "label": "Hakasmed Medikal",
+      "category": null
+    },
+    {
       "phone_number": "+905466057464",
       "label": "PTT - YEŞİLYÖRE ACENTELİĞİ",
       "category": null
@@ -18210,6 +18835,11 @@
       "category": null
     },
     {
+      "phone_number": "+908502100888",
+      "label": "Arçelik Müşteri Hizmetleri",
+      "category": null
+    },
+    {
       "phone_number": "+908502106900",
       "label": "Gratis Müşteri Hizmetleri",
       "category": null
@@ -18217,6 +18847,11 @@
     {
       "phone_number": "+908502109494",
       "label": "ÇiçekSepeti Satıcı Destek",
+      "category": null
+    },
+    {
+      "phone_number": "+908502110111",
+      "label": "HSBC Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18277,6 +18912,11 @@
     {
       "phone_number": "+908502220402",
       "label": "Halkbank Diğer Kurumsal Hat 0850-0402",
+      "category": null
+    },
+    {
+      "phone_number": "+908502220444",
+      "label": "Yapı Kredi Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18355,8 +18995,18 @@
       "category": null
     },
     {
+      "phone_number": "+908502222910",
+      "label": "Burgan Bank Müşteri Hizmetleri",
+      "category": null
+    },
+    {
       "phone_number": "+908502223245",
       "label": "Homend Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908502223663",
+      "label": "Enpara Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18385,6 +19035,16 @@
       "category": null
     },
     {
+      "phone_number": "+908502225666",
+      "label": "Albaraka Türk Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908502226660",
+      "label": "Eureko Sigorta",
+      "category": null
+    },
+    {
       "phone_number": "+908502227434",
       "label": "HDI Katılım Sigorta İletişim Hattı",
       "category": null
@@ -18397,6 +19057,16 @@
     {
       "phone_number": "+908502227585",
       "label": "Halkbank TOKİ Hattı",
+      "category": null
+    },
+    {
+      "phone_number": "+908502227777",
+      "label": "Fibabanka Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908502227878",
+      "label": "Şekerbank Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18457,6 +19127,11 @@
     {
       "phone_number": "+908502352345",
       "label": "Adil Katılım İletişim Merkezi",
+      "category": null
+    },
+    {
+      "phone_number": "+908502400303",
+      "label": "e-Nabız İletişim Merkezi",
       "category": null
     },
     {
@@ -18865,6 +19540,11 @@
       "category": null
     },
     {
+      "phone_number": "+908503117701",
+      "label": "İninal Müşteri Hizmetleri",
+      "category": null
+    },
+    {
       "phone_number": "+908503330011",
       "label": "n11 Müşteri Hizmetleri",
       "category": null
@@ -18890,6 +19570,11 @@
       "category": null
     },
     {
+      "phone_number": "+908503400340",
+      "label": "Papara Destek",
+      "category": null
+    },
+    {
       "phone_number": "+908503403434",
       "label": "Koru Sigorta Müşteri İletişim Merkezi",
       "category": null
@@ -18902,6 +19587,11 @@
     {
       "phone_number": "+908503777703",
       "label": "Hepiyi Çözüm Merkezi Hattı 2",
+      "category": null
+    },
+    {
+      "phone_number": "+908503902770",
+      "label": "Amazon Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18925,8 +19615,23 @@
       "category": null
     },
     {
+      "phone_number": "+908504340434",
+      "label": "Mikrotel İletişim",
+      "category": null
+    },
+    {
+      "phone_number": "+908504341212",
+      "label": "Fumefly",
+      "category": null
+    },
+    {
       "phone_number": "+908504606262",
       "label": "Ana Sigorta Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908504730000",
+      "label": "Kırmızı Santral / TFON Telekomünikasyon Hiz. Ltd. Şti.",
       "category": null
     },
     {
@@ -18940,6 +19645,16 @@
       "category": null
     },
     {
+      "phone_number": "+908504801600",
+      "label": "Acil Kurye",
+      "category": null
+    },
+    {
+      "phone_number": "+908504802535",
+      "label": "Vivense",
+      "category": null
+    },
+    {
       "phone_number": "+908504807505",
       "label": "BNP Paribas Cardif Sigorta ve Emeklilik İletişim Hattı",
       "category": null
@@ -18950,8 +19665,38 @@
       "category": null
     },
     {
+      "phone_number": "+908505200444",
+      "label": "Fortis Telekom",
+      "category": null
+    },
+    {
+      "phone_number": "+908505200520",
+      "label": "Fortis Telekom",
+      "category": null
+    },
+    {
+      "phone_number": "+908505320000",
+      "label": "Verimor Telekom",
+      "category": null
+    },
+    {
+      "phone_number": "+908505320712",
+      "label": "Cepfix çağrı merkezi",
+      "category": null
+    },
+    {
       "phone_number": "+908505321144",
       "label": "Dyson Destek Hattı",
+      "category": null
+    },
+    {
+      "phone_number": "+908505322121",
+      "label": "A1 Capital Yatırım çağrı merkezi",
+      "category": null
+    },
+    {
+      "phone_number": "+908505322222",
+      "label": "Evidea Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -18960,13 +19705,48 @@
       "category": null
     },
     {
+      "phone_number": "+908505323064",
+      "label": "Doğtaş Müşteri Hizmetleri",
+      "category": null
+    },
+    {
       "phone_number": "+908505323322",
       "label": "Decathlon Müşteri Hizmetleri",
       "category": null
     },
     {
+      "phone_number": "+908505324434",
+      "label": "Osevio çağrı merkezi",
+      "category": null
+    },
+    {
+      "phone_number": "+908505324747",
+      "label": "Golden Rose e-ticaret müşteri hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908505324800",
+      "label": "Fullnet müşteri hizmetleri/teknik destek",
+      "category": null
+    },
+    {
       "phone_number": "+908505325050",
       "label": "Getir ve GetirYemek Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908505326258",
+      "label": "Obilet Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908505327000",
+      "label": "MACFit Destek",
+      "category": null
+    },
+    {
+      "phone_number": "+908505330533",
+      "label": "D-Smart yeni abonelik / çağrı merkezi",
       "category": null
     },
     {
@@ -18980,8 +19760,18 @@
       "category": null
     },
     {
+      "phone_number": "+908505628108",
+      "label": "Alokom Haberleşme",
+      "category": null
+    },
+    {
       "phone_number": "+908506656363",
       "label": "Hepiyi Sigorta Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908507063111",
+      "label": "Esperro çağrı merkezi",
       "category": null
     },
     {
@@ -18992,6 +19782,11 @@
     {
       "phone_number": "+908507240346",
       "label": "English Home Müşteri Hizmetleri",
+      "category": null
+    },
+    {
+      "phone_number": "+908507240580",
+      "label": "Firma Hattı",
       "category": null
     },
     {
@@ -19075,6 +19870,11 @@
       "category": null
     },
     {
+      "phone_number": "+908507550606",
+      "label": "Firma Hattı",
+      "category": null
+    },
+    {
       "phone_number": "+908507550755",
       "label": "MAPFRE Sigorta Müşteri Hizmetleri",
       "category": null
@@ -19092,6 +19892,11 @@
     {
       "phone_number": "+908507559987",
       "label": "Watsons İletişim Merkezi",
+      "category": null
+    },
+    {
+      "phone_number": "+908507591515",
+      "label": "Trendyol Express Müşteri Hizmetleri",
       "category": null
     },
     {
@@ -19125,15 +19930,20 @@
       "category": null
     },
     {
+      "phone_number": "+908509550955",
+      "label": "Kolay Gelsin Kargo",
+      "category": null
+    },
+    {
       "phone_number": "+908882281212",
       "label": "Pegasus Çağrı Merkezi",
       "category": null
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 4083,
-    "identify_count": 3825,
-    "exact_blocking_count": 258,
+    "total_numbers_considered": 5999,
+    "identify_count": 3987,
+    "exact_blocking_count": 2012,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },
