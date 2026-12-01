@@ -1,8 +1,8 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-12-01T08:52:27.803Z",
-  "version": "v1-964066935c202550",
-  "entry_count": 5999,
+  "generated_at": "2026-12-01T08:58:16.986Z",
+  "version": "v1-e1f05631d105c702",
+  "entry_count": 6347,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -8345,8 +8345,2096 @@
       "block_recommended": true
     },
     {
+      "phone_number": "+902129600060",
+      "label": "Park Dedeman Şişli",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129600061",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600062",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600063",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600064",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600065",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600066",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600067",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600068",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600069",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600500",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600501",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600502",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600503",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600504",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600505",
+      "label": "Tera Finans Faktoring",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129600506",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600507",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600508",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129600509",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620060",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620061",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620062",
+      "label": "Korkmaz Digital",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129620063",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620064",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620065",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620066",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620067",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620068",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620069",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620210",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620211",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620212",
+      "label": "Argelato Türkiye",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129620213",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620214",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620215",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620216",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620217",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620218",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620219",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620240",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620241",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620242",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620243",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620244",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620245",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620246",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620247",
+      "label": "Agra İletişim / Agra Fintech",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129620248",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620249",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620260",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620261",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620262",
+      "label": "Prof. Dr. İbrahim İkizceli",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129620263",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620264",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620265",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620266",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620267",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620268",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620269",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620520",
+      "label": "Alisvita",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129620521",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620522",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620523",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620524",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620525",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620526",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620527",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620528",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129620529",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630020",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630021",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630022",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630023",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630024",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630025",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630026",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630027",
+      "label": "e27.com.tr / LMW Elektronik",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630028",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630029",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630080",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630081",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630082",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630083",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630084",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630085",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630087",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630088",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630089",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630240",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630241",
+      "label": "Genius Teknoloji",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630242",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630243",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630244",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630245",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630246",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630247",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630248",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630249",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630280",
+      "label": "Buyatek",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630281",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630282",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630283",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630284",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630285",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630286",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630287",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630288",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630289",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630340",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630341",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630342",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630343",
+      "label": "Vize Merkezi İstanbul",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630344",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630345",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630346",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630347",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630348",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630349",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630450",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630451",
+      "label": "Euroasia Global Visa Services",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630452",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630453",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630454",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630455",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630456",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630457",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630458",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630459",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630500",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630501",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630502",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630503",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630504",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630505",
+      "label": "Narhost / Pixoof Teknoloji",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129630506",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630507",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630508",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129630509",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
       "phone_number": "+902129631901",
       "label": "Spam",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632310",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632311",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632312",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632313",
+      "label": "Euroasia Global Visa Services",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129632314",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632315",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632316",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632317",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632318",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129632319",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633340",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633341",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633342",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633343",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633344",
+      "label": "Sanat Akademi Eğitim Merkezleri",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129633345",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633346",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633347",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633348",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129633349",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634720",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634721",
+      "label": "Mallexpert",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129634722",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634723",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634724",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634725",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634726",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634727",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634728",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634729",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634820",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634821",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634822",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634823",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634824",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634825",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634826",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634827",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129634828",
+      "label": "Mallexpert",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129634829",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651200",
+      "label": "KTK Biopharm Teknik",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129651201",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651202",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651203",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651204",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651205",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651206",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651207",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651208",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129651209",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653130",
+      "label": "Gürbüz Prodüksiyon",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129653131",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653132",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653133",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653134",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653135",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653136",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653137",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653138",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129653139",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656000",
+      "label": "Elibüyük Otomotiv",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129656001",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656002",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656003",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656004",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656005",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656006",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656007",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656008",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129656009",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658040",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658041",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658042",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658043",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658044",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658045",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658046",
+      "label": "İmadal",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129658047",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658048",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129658049",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673470",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673471",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673472",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673473",
+      "label": "IMFire Yangın Teknolojileri",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129673474",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673475",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673476",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673477",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673478",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129673479",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674460",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674461",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674462",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674463",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674464",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674465",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674466",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674467",
+      "label": "MBR Teknoloji / Kurumsal360",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129674468",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129674469",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682020",
+      "label": "Mayla Golden Horn Hotel",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682021",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682022",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682023",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682024",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682025",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682026",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682027",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682028",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682029",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682050",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682051",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682052",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682054",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682055",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682056",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682057",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682058",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682059",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682120",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682121",
+      "label": "KA Hotel & Suites",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682122",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682123",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682124",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682125",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682126",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682127",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682128",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682129",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682220",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682221",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682222",
+      "label": "TYT Pack System",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682223",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682224",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682225",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682226",
+      "label": "TYT Pack System",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682227",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682228",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682229",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682510",
+      "label": "Best Western Premier Ottoperla",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682511",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682512",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682513",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682514",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682515",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682516",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682517",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682518",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682519",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682820",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682821",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682822",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682823",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682824",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682825",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682826",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682827",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682828",
+      "label": "Root Karaköy",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682829",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682840",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682841",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682842",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682843",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682844",
+      "label": "Ugisoft",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129682845",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682846",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682847",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682848",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682849",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682920",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682921",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682922",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682923",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682924",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682925",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682926",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682927",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682928",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129682929",
+      "label": "Lady Diana Hotel",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129690150",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690151",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690152",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690153",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690154",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690155",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690156",
+      "label": "CM Otomasyon",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129690157",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690158",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129690159",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692520",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692521",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692522",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692523",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692524",
+      "label": "Erkay İnşaat",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129692525",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692526",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692527",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692528",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129692529",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697170",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697171",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697172",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697173",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697174",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697175",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697176",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697177",
+      "label": "Spam: Çeşitli",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129697178",
+      "label": "Steel Mutfak",
+      "block": false,
+      "block_recommended": false
+    },
+    {
+      "phone_number": "+902129697179",
+      "label": "Spam: Çeşitli",
       "block": true,
       "block_recommended": true
     },

@@ -1,8 +1,8 @@
 {
   "protection_layer": "caller_id_exact",
-  "generated_at": "2026-12-01T08:52:27.803Z",
-  "version": "v1-95e6a1d55c7177a5",
-  "entry_count": 3987,
+  "generated_at": "2026-12-01T08:58:16.986Z",
+  "version": "v1-1dbc9324e160c450",
+  "entry_count": 4021,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -2352,6 +2352,176 @@
     {
       "phone_number": "+902129487878",
       "label": "Astra Holding",
+      "category": null
+    },
+    {
+      "phone_number": "+902129600060",
+      "label": "Park Dedeman Şişli",
+      "category": null
+    },
+    {
+      "phone_number": "+902129600505",
+      "label": "Tera Finans Faktoring",
+      "category": null
+    },
+    {
+      "phone_number": "+902129620062",
+      "label": "Korkmaz Digital",
+      "category": null
+    },
+    {
+      "phone_number": "+902129620212",
+      "label": "Argelato Türkiye",
+      "category": null
+    },
+    {
+      "phone_number": "+902129620247",
+      "label": "Agra İletişim / Agra Fintech",
+      "category": null
+    },
+    {
+      "phone_number": "+902129620262",
+      "label": "Prof. Dr. İbrahim İkizceli",
+      "category": null
+    },
+    {
+      "phone_number": "+902129620520",
+      "label": "Alisvita",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630027",
+      "label": "e27.com.tr / LMW Elektronik",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630241",
+      "label": "Genius Teknoloji",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630280",
+      "label": "Buyatek",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630343",
+      "label": "Vize Merkezi İstanbul",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630451",
+      "label": "Euroasia Global Visa Services",
+      "category": null
+    },
+    {
+      "phone_number": "+902129630505",
+      "label": "Narhost / Pixoof Teknoloji",
+      "category": null
+    },
+    {
+      "phone_number": "+902129632313",
+      "label": "Euroasia Global Visa Services",
+      "category": null
+    },
+    {
+      "phone_number": "+902129633344",
+      "label": "Sanat Akademi Eğitim Merkezleri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129634721",
+      "label": "Mallexpert",
+      "category": null
+    },
+    {
+      "phone_number": "+902129634828",
+      "label": "Mallexpert",
+      "category": null
+    },
+    {
+      "phone_number": "+902129651200",
+      "label": "KTK Biopharm Teknik",
+      "category": null
+    },
+    {
+      "phone_number": "+902129653130",
+      "label": "Gürbüz Prodüksiyon",
+      "category": null
+    },
+    {
+      "phone_number": "+902129656000",
+      "label": "Elibüyük Otomotiv",
+      "category": null
+    },
+    {
+      "phone_number": "+902129658046",
+      "label": "İmadal",
+      "category": null
+    },
+    {
+      "phone_number": "+902129673473",
+      "label": "IMFire Yangın Teknolojileri",
+      "category": null
+    },
+    {
+      "phone_number": "+902129674467",
+      "label": "MBR Teknoloji / Kurumsal360",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682020",
+      "label": "Mayla Golden Horn Hotel",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682121",
+      "label": "KA Hotel & Suites",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682222",
+      "label": "TYT Pack System",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682226",
+      "label": "TYT Pack System",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682510",
+      "label": "Best Western Premier Ottoperla",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682828",
+      "label": "Root Karaköy",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682844",
+      "label": "Ugisoft",
+      "category": null
+    },
+    {
+      "phone_number": "+902129682929",
+      "label": "Lady Diana Hotel",
+      "category": null
+    },
+    {
+      "phone_number": "+902129690156",
+      "label": "CM Otomasyon",
+      "category": null
+    },
+    {
+      "phone_number": "+902129692524",
+      "label": "Erkay İnşaat",
+      "category": null
+    },
+    {
+      "phone_number": "+902129697178",
+      "label": "Steel Mutfak",
       "category": null
     },
     {
@@ -19941,9 +20111,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 5999,
-    "identify_count": 3987,
-    "exact_blocking_count": 2012,
+    "total_numbers_considered": 6347,
+    "identify_count": 4021,
+    "exact_blocking_count": 2326,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },
