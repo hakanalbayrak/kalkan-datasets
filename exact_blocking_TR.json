@@ -1,8 +1,8 @@
 {
   "protection_layer": "exact_blocking",
-  "generated_at": "2026-12-01T08:58:16.986Z",
-  "version": "v1-bcfbf4ba208abd55",
-  "entry_count": 2326,
+  "generated_at": "2026-12-05T18:15:44.461Z",
+  "version": "v1-677696a900a7d25d",
+  "entry_count": 2330,
   "entries": [
     {
       "phone_number": "+902123156500",
@@ -2580,6 +2580,12 @@
     },
     {
       "phone_number": "+902129222742",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902129222787",
       "label": "Reported",
       "category": null,
       "block": true
@@ -8591,6 +8597,18 @@
       "block": true
     },
     {
+      "phone_number": "+902169222542",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902169222668",
+      "label": "Reported by user",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+902169890001",
       "label": "Spam: Internet",
       "category": null,
@@ -13913,6 +13931,12 @@
       "block": true
     },
     {
+      "phone_number": "+908509010528",
+      "label": "Reported",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+908509010557",
       "label": "Spam",
       "category": null,
@@ -13962,9 +13986,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 6347,
+    "total_numbers_considered": 6351,
     "identify_count": 4021,
-    "exact_blocking_count": 2326,
+    "exact_blocking_count": 2330,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },

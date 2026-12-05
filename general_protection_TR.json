@@ -1,8 +1,8 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-12-01T08:58:16.986Z",
-  "version": "v1-e1f05631d105c702",
-  "entry_count": 6347,
+  "generated_at": "2026-12-05T18:15:44.461Z",
+  "version": "v1-c4d0329cdc5a0cf2",
+  "entry_count": 6351,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -5094,6 +5094,12 @@
     },
     {
       "phone_number": "+902129222742",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902129222787",
       "label": "Reported",
       "block": true,
       "block_recommended": true
@@ -12859,6 +12865,18 @@
     {
       "phone_number": "+902169221238",
       "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902169222542",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+902169222668",
+      "label": "Reported by user",
       "block": true,
       "block_recommended": true
     },
@@ -38022,6 +38040,12 @@
     },
     {
       "phone_number": "+908509010407",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
+    },
+    {
+      "phone_number": "+908509010528",
       "label": "Reported",
       "block": true,
       "block_recommended": true

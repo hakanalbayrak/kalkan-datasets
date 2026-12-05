@@ -1,7 +1,7 @@
 {
   "protection_layer": "caller_id_exact",
-  "generated_at": "2026-12-01T08:58:16.986Z",
-  "version": "v1-1dbc9324e160c450",
+  "generated_at": "2026-12-05T18:15:44.461Z",
+  "version": "v1-c5b14f0e0867e44c",
   "entry_count": 4021,
   "entries": [
     {
@@ -20111,9 +20111,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 6347,
+    "total_numbers_considered": 6351,
     "identify_count": 4021,
-    "exact_blocking_count": 2326,
+    "exact_blocking_count": 2330,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },
