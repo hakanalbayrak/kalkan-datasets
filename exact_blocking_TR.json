@@ -1,8 +1,8 @@
 {
   "protection_layer": "exact_blocking",
-  "generated_at": "2026-12-05T18:15:44.461Z",
-  "version": "v1-677696a900a7d25d",
-  "entry_count": 2330,
+  "generated_at": "2026-12-05T18:49:32.038Z",
+  "version": "v1-fe34370b436c3058",
+  "entry_count": 2332,
   "entries": [
     {
       "phone_number": "+902123156500",
@@ -1321,6 +1321,12 @@
     {
       "phone_number": "+902127068849",
       "label": "Spam: Çeşitli",
+      "category": null,
+      "block": true
+    },
+    {
+      "phone_number": "+902128220408",
+      "label": "Reported",
       "category": null,
       "block": true
     },
@@ -8604,7 +8610,7 @@
     },
     {
       "phone_number": "+902169222668",
-      "label": "Reported by user",
+      "label": "Reported",
       "category": null,
       "block": true
     },
@@ -13529,6 +13535,12 @@
       "block": true
     },
     {
+      "phone_number": "+908505454309",
+      "label": "Reported by user",
+      "category": null,
+      "block": true
+    },
+    {
       "phone_number": "+908505454331",
       "label": "Reported",
       "category": null,
@@ -13986,9 +13998,9 @@
     }
   ],
   "routing_summary": {
-    "total_numbers_considered": 6351,
+    "total_numbers_considered": 6353,
     "identify_count": 4021,
-    "exact_blocking_count": 2330,
+    "exact_blocking_count": 2332,
     "admin_override_count": 0,
     "policy_non_block_override_count": 0
   },

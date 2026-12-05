@@ -1,8 +1,8 @@
 {
   "protection_layer": "general",
-  "generated_at": "2026-12-05T18:15:44.461Z",
-  "version": "v1-c4d0329cdc5a0cf2",
-  "entry_count": 6351,
+  "generated_at": "2026-12-05T18:49:32.038Z",
+  "version": "v1-20deffe090172983",
+  "entry_count": 6353,
   "entries": [
     {
       "phone_number": "+904440000",
@@ -3585,6 +3585,12 @@
       "label": "PTT - MAVİGÖL ŞUBESİ",
       "block": false,
       "block_recommended": false
+    },
+    {
+      "phone_number": "+902128220408",
+      "label": "Reported",
+      "block": true,
+      "block_recommended": true
     },
     {
       "phone_number": "+902128220567",
@@ -12876,7 +12882,7 @@
     },
     {
       "phone_number": "+902169222668",
-      "label": "Reported by user",
+      "label": "Reported",
       "block": true,
       "block_recommended": true
     },
@@ -37431,6 +37437,12 @@
       "label": "AppleConnect",
       "block": false,
       "block_recommended": false
+    },
+    {
+      "phone_number": "+908505454309",
+      "label": "Reported by user",
+      "block": true,
+      "block_recommended": true
     },
     {
       "phone_number": "+908505454331",
